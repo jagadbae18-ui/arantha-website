@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arantha Jagad | Digital Creator</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+  /* --- CSS SECTION --- */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    background: #050505;
+    color: white;
+    overflow-x: hidden;
+    cursor: none; /* Menyembunyikan kursor asli */
+  }
+
+  /* Background Gradient Animation */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, #8f00ff, #00f7ff, #000);
+    animation: bgMove 15s linear infinite;
+    z-index: -1;
+    opacity: 0.15;
+  }
+
+  @keyframes bgMove {
+    0% { transform: translate(0,0); }
+    50% { transform: translate(-25%, -25%); }
+    100% { transform: translate(0,0); }
+  }
+
+  /* Custom Cursor Glow */
+  .cursor {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #00f7ff;
+    pointer-events: none;
+    mix-blend-mode: difference;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease-out;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 8vw, 4rem); /* Ukuran teks adaptif */
+    background: linear-gradient(90deg, #00f7ff, #8f00ff);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .hero p {
+    opacity: 0.7;
+    margin: 15px 0 30px;
+    font-weight: 300;
+  }
+
+  /* BUTTONS */
+  .btn {
+    display: inline-block;
+    padding: 14px 35px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00f7ff, #8f00ff);
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+    border: none;
+  }
+
+  .btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 247, 255, 0.6);
+  }
+
+  /* GLASS CARD */
+  .card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 15px;
+    flex: 1 1 250px;
+    max-width: 300px;
+    transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+
+  .card:hover {
+    transform: translateY(-15px);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(143, 0, 255, 0.4);
+  }
+
+  /* SECTION STYLING */
+  section {
+    padding: 100px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+
+  .grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  /* CTA SECTION */
+  .cta {
+    background: linear-gradient(90deg, #8f00ff, #00f7ff);
+    padding: 60px 30px;
+    border-radius: 30px;
+    margin-top: 50px;
+  }
+
+  footer {
+    padding: 40px;
+    text-align: center;
+    opacity: 0.4;
+    font-size: 0.9rem;
+  }
+
+  /* SCROLL ANIMATION */
+  .fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease-out;
+  }
+
+  .fade.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Responsive Fix for Mobile */
+  @media (max-width: 600px) {
+    body { cursor: auto; } /* Kembalikan kursor di layar sentuh */
+    .cursor { display: none; }
+    section { padding: 60px 15px; }
+  }
+</style>
+</head>
+
+<body>
+
+  <div class="cursor"></div>
+
+  <section class="hero">
+    <h1 class="fade show">ARANTHA JAGAD</h1>
+…
